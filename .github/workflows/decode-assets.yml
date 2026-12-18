@@ -1,0 +1,38 @@
+name: Decode preview binary assets
+on:
+  push:
+    branches: [main]
+    paths:
+      - "_b64/**"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode base64 assets into binary files
+        run: |
+          set -e
+          if [ -d _b64 ]; then
+            find _b64 -type f -name '*.b64' | while read -r f; do
+              out="${f#_b64/}"
+              out="${out%.b64}"
+              mkdir -p "$(dirname "$out")"
+              base64 -d "$f" > "$out"
+              echo "decoded $out $(stat -c %s "$out") bytes"
+            done
+            rm -rf _b64
+          fi
+          git rm -r -q --cached .github/workflows/decode-assets.yml || true
+          rm -f .github/workflows/decode-assets.yml
+          rmdir .github/workflows .github 2>/dev/null || true
+      - name: Commit decoded assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Decode binary image assets for preview"
+          git push origin HEAD:main
