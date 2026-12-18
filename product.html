@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.ico">
+  <meta charset="UTF-8" />
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=1e323832-63c8-476e-9ba2-0a27af421189
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta property="og:image" content="https://careypapersltd.netlify.app/.netlify/og-image/c4bd6add9433c203c131e53372755b46.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product – Carey Paper Co.</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+:root {
+  --purple: #4c1d95;
+  --purple-2: #6d28d9;
+  --violet: #2e1065;
+  --orange: #f97316;
+  --orange-2: #ea580c;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #e2e8f0;
+  --bg: #f8fafc;
+  --white: #fff;
+  --ok: #16a34a;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: Inter, system-ui, sans-serif; color: var(--ink); background: var(--white); line-height: 1.55; }
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+.wrap { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+.topbar {
+  position: sticky; top: 0; z-index: 50;
+  background: #f4f1f8; border-bottom: 1px solid #ece7f3;
+}
+.topbar-inner { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; }
+.brand .mark {
+  width: 40px; height: 40px; border-radius: 10px;
+  background: linear-gradient(180deg, var(--orange), var(--orange-2));
+  color: #fff; display: grid; place-items: center; font-size: 18px;
+}
+.brand small { display: block; font-weight: 500; color: var(--muted); font-size: 12px; }
+nav.desk { display: flex; align-items: center; gap: 18px; }
+nav.desk a { font-size: 14px; font-weight: 600; color: #334155; }
+nav.desk a.active, nav.desk a:hover { color: var(--orange-2); }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  background: linear-gradient(90deg, var(--orange), #ef4444);
+  color: #fff; border: 0; border-radius: 10px; padding: 11px 18px;
+  font-weight: 700; font-size: 14px; cursor: pointer;
+}
+.btn:hover { filter: brightness(1.05); }
+.btn.white { background: #fff; color: var(--ink); }
+.btn.ghost { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.35); }
+.btn.dark { background: var(--ink); }
+.hamburger { display: none; background: none; border: 0; font-size: 22px; cursor: pointer; }
+.mobile-nav { display: none; padding: 0 16px 14px; }
+.mobile-nav.open { display: grid; gap: 8px; }
+.mobile-nav a { padding: 10px 4px; font-weight: 600; }
+
+.hero {
+  background: radial-gradient(900px 500px at 70% -10%, #7c3aed, transparent 55%),
+              linear-gradient(180deg, #3b0764 0%, #4c1d95 45%, #2e1065 100%);
+  color: #fff; padding: 72px 0 56px; text-align: center; position: relative; overflow: hidden;
+}
+.hero h1 { font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.05; font-weight: 800; max-width: 18ch; margin: 0 auto 16px; }
+.hero h1 em { color: var(--orange); font-style: normal; }
+.hero p { max-width: 62ch; margin: 0 auto 26px; color: #ddd6fe; font-size: 1.05rem; }
+.hero p strong { color: #fff; }
+.hero-cta { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 48px; }
+.stats b { display: block; font-size: 2rem; }
+.stats span { color: #c4b5fd; font-size: .9rem; }
+.trust { display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; margin-top: 22px; color: #e9d5ff; font-size: .88rem; }
+
+section { padding: 64px 0; }
+.sec-kicker { color: var(--orange-2); font-weight: 700; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; }
+h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); margin: 6px 0 10px; }
+.lead { color: var(--muted); max-width: 62ch; }
+
+.certs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.cert { background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+.cert b { display: block; margin-bottom: 4px; }
+
+.brands { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.card {
+  background: #fff; border: 1px solid var(--line); border-radius: 16px; overflow: hidden;
+  display: flex; flex-direction: column; box-shadow: 0 8px 24px rgba(15,23,42,.04);
+}
+.card .pic { height: 190px; background: #f8fafc; padding: 16px; }
+.card .pic img { width: 100%; height: 100%; object-fit: contain; }
+.card .body { padding: 16px 16px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.tag { font-size: 11px; font-weight: 800; color: var(--orange-2); letter-spacing: .08em; text-transform: uppercase; }
+.card h3 { font-size: 1.15rem; }
+.card p { color: var(--muted); font-size: .9rem; }
+.stars { color: #f59e0b; font-size: .85rem; font-weight: 700; }
+.feats { color: #334155; font-size: .85rem; }
+.card .btn { width: 100%; margin-top: auto; }
+
+.banner {
+  background: linear-gradient(90deg, #4c1d95, #7c3aed);
+  color: #fff; border-radius: 18px; padding: 28px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;
+}
+.reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.review { border: 1px solid var(--line); border-radius: 16px; padding: 18px; background: #fff; }
+.review .who { display: flex; gap: 10px; align-items: center; margin-top: 12px; }
+.avatar { width: 38px; height: 38px; border-radius: 50%; background: #4c1d95; color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 12px; }
+.flag { font-size: 12px; font-weight: 700; color: var(--orange-2); }
+
+.challenges { display: grid; gap: 12px; }
+.challenge { border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; background: #fff; }
+.why { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.why article { background: var(--bg); border-radius: 14px; padding: 20px; }
+
+form.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+form .full { grid-column: 1 / -1; }
+label { font-size: 13px; font-weight: 700; display: block; margin-bottom: 6px; }
+input, select, textarea {
+  width: 100%; border: 1px solid var(--line); border-radius: 10px; padding: 11px 12px; font: inherit; background: #fff;
+}
+textarea { min-height: 110px; resize: vertical; }
+.notice { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; border-radius: 12px; padding: 12px 14px; margin-bottom: 14px; }
+.pricebox { background: #0f172a; color: #fff; border-radius: 16px; padding: 18px; }
+.pricebox b { font-size: 2rem; display: block; }
+.pricebox span { color: #94a3b8; font-size: .85rem; }
+.layout { display: grid; grid-template-columns: 1.1fr .9fr; gap: 28px; align-items: start; }
+.wa svg { width:30px;height:30px;display:block; }
+.wa {
+  position: fixed; right: 18px; bottom: 18px; z-index: 60;
+  width: 56px; height: 56px; border-radius: 50%; background: #25d366;
+  display: grid; place-items: center; color: #fff; font-size: 28px;
+  box-shadow: 0 10px 24px rgba(37,211,102,.4);
+}
+footer { background: #0b1220; color: #cbd5e1; padding: 36px 0 24px; margin-top: 20px; }
+.foot { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 20px; }
+footer h4 { color: #fff; margin-bottom: 10px; }
+footer a { display: block; color: #94a3b8; margin: 6px 0; font-size: .9rem; }
+.copy { border-top: 1px solid #1e293b; margin-top: 22px; padding-top: 14px; font-size: .82rem; color: #64748b; }
+.alert { background: #fff7ed; border: 1px solid #fdba74; color: #9a3412; border-radius: 12px; padding: 12px 14px; margin: 12px 0; }
+@media (max-width: 900px) {
+  nav.desk { display: none; }
+  .hamburger { display: block; }
+  .stats, .certs, .brands, .reviews, .why, .foot, .layout, form.grid { grid-template-columns: 1fr 1fr; }
+  .hero { padding: 48px 0 36px; }
+}
+@media (max-width: 640px) {
+  .stats, .certs, .brands, .reviews, .why, .foot, .layout, form.grid { grid-template-columns: 1fr; }
+}
+
+.mobile-nav{display:none}
+.mobile-nav.open{display:grid}
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class='brand' href='index.html'><img src="assets/logo-header.png" alt="Carey Papers" style="height:48px;width:auto;display:block"></a>
+      <nav class="desk">
+        <a href='index.html'>Home</a><a data-nav='products.html' href='products.html'>Products</a>
+        <a href='reviews.html'>Reviews</a><a href='about.html'>About</a><a href='contact.html'>Contact</a>
+        <a class='btn' href='quote.html'>Get Quote</a>
+      </nav>
+      <button class="hamburger" onclick="toggleMenu()">☰</button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href='index.html'>Home</a><a href='products.html'>Products</a><a href='reviews.html'>Reviews</a>
+      <a href='about.html'>About</a><a href='contact.html'>Contact</a><a href='quote.html'>Get Quote</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <p><a href='products.html'>← Back to products</a></p>
+      <div class="layout" style="margin-top:18px" id="productRoot">Loading…</div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap copy">© 2026 Carey Paper Co., Ltd. · FOB Thailand</div>
+  <div class="wrap copy">155 Moo 2, Samrong Klang, Phra Pradaeng, Samut Prakan 10540, Bangkok</div>
+  <div class="wrap copy" style="border-top:0;margin-top:10px;padding-top:0" data-country-links>A4 copy paper by country: <a style="display:inline;margin:0;color:#94a3b8;text-decoration:underline" href="nigeria.html">Nigeria</a> · <a style="display:inline;margin:0;color:#94a3b8;text-decoration:underline" href="ghana.html">Ghana</a> · <a style="display:inline;margin:0;color:#94a3b8;text-decoration:underline" href="kenya.html">Kenya</a> · <a style="display:inline;margin:0;color:#94a3b8;text-decoration:underline" href="tanzania.html">Tanzania</a> · <a style="display:inline;margin:0;color:#94a3b8;text-decoration:underline" href="cote-divoire.html">Côte d'Ivoire</a> · <a style="display:inline;margin:0;color:#94a3b8;text-decoration:underline" href="cameroon.html">Cameroun</a> · <a style="display:inline;margin:0;color:#94a3b8;text-decoration:underline" href="mozambique.html">Mozambique</a> · <a style="display:inline;margin:0;color:#94a3b8;text-decoration:underline" href="ethiopia.html">Ethiopia</a></div></footer>
+  <a class="wa" id="waFloat" href="https://wa.me/66642641701" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M20.5 3.5A11 11 0 0 0 2.1 17.2L1 23l5.9-1.1A11 11 0 0 0 21.5 8.6a10.9 10.9 0 0 0-1-5.1zM12 20.2a9.1 9.1 0 0 1-4.6-1.3l-.3-.2-3.5.7.7-3.4-.2-.3A9.2 9.2 0 1 1 12 20.2zm5-6.9c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1-.7.9-.8 1-.3.2-.6.1a7.5 7.5 0 0 1-2.2-1.4 8.3 8.3 0 0 1-1.5-1.9c-.2-.3 0-.4.1-.6l.4-.5.1-.2a.5.5 0 0 0 0-.5c0-.1-.6-1.4-.8-1.9s-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4 15 15 0 0 0 1.5.6 3.6 3.6 0 0 0 1.6.1 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg></a>
+  <script>
+const WA = "66642641701";
+const MAIL = "info@globalcareypaper.com";
+const FOB = { 70: 1.3, 75: 1.4, 80: 1.5 };
+
+const PRODUCTS = [
+  { id: "double-a", name: "Double A", origin: "Thailand", region: "Thai mill", cat: "Office Paper", tag: "Most popular", img: "assets/f3dbc60a-30ab-497a-9ff2-a486fc53c98d.png", rating: 4.9, blurb: "Farmed-fiber office sheet. Smooth, low dust, specified when jams are not acceptable.", features: ["Ultra-smooth finish", "Jam-resistant cut", "High opacity duplex"] },
+  { id: "navigator", name: "Navigator", origin: "Portugal / EU", region: "European mill", cat: "Premium Paper", tag: "Premium", img: "assets/4c4d9920-1a58-41af-998f-86d249dc0588.png", rating: 4.8, blurb: "Ultra-bright European multipurpose paper for client-facing print.", features: ["High brightness", "Silky surface", "FSC / EcoLabel lots"] },
+  { id: "paperone", name: "PaperOne", origin: "Indonesia", region: "APRIL Group", cat: "Office Paper", tag: "Color work", img: "assets/0da5b5f7-e054-4663-a374-05a32f41f357.png", rating: 4.7, blurb: "ProDigi-type surface that holds toner and ink for decks and letterheads.", features: ["Sharp graphics", "Reliable bulk supply", "PEFC lots"] },
+  { id: "jk-paper", name: "JK Paper", origin: "India", region: "JK Paper", cat: "Office Paper", tag: "Value", img: "assets/b8bd821a-7ec4-4c3b-8ede-6ca2caf43943.png", rating: 4.6, blurb: "Indian mill brand for mixed office and copier rooms that need a known wrapper.", features: ["Strong sheet", "Copier ready", "Tender-friendly brand"] },
+  { id: "chamex", name: "Chamex", origin: "Brazil", region: "International Paper", cat: "Office Paper", tag: "Americas", img: "assets/61235217-a967-4dbd-811e-701b46b180e1.png", rating: 4.7, blurb: "Everyday multipurpose sheet with a wrapper distributors already recognize.", features: ["Virgin pulp", "Clean runnability", "70 / 75 / 80gsm"] },
+  { id: "xerox", name: "Xerox", origin: "Global brand", region: "Licensed mills", cat: "Office Paper", tag: "Copier rooms", img: "assets/060c034d-2341-42bb-aa09-6715ec80ef06.png", rating: 4.8, blurb: "The copier-room name. Consistent moisture and cut for mixed fleets.", features: ["Technology grade", "Carton + ream pack", "Laser / inkjet"] },
+  { id: "rotatrim", name: "Mondi Rotatrim", origin: "South Africa / EU", region: "Mondi", cat: "Premium Paper", tag: "Tender spec", img: "assets/087cff27-58f2-4e6e-b4ff-1b10715597c6.png", rating: 4.6, blurb: "FSC-mix performance paper written into many African office tenders.", features: ["FSC mix", "High whiteness", "Professional finish"] },
+  { id: "ik-plus", name: "IK Plus", origin: "Indonesia", region: "APP / Indah Kiat", cat: "Office Paper", tag: "Volume", img: "assets/4d87f403-b9d3-4fa0-8473-a953ed74d708.png", rating: 4.5, blurb: "The volume contract sheet. Moisture-controlled, high-speed copier ready.", features: ["Grade A", "102–104% white", "Best 20ft opener"] },
+  { id: "paperline-gold", name: "Paperline Gold", origin: "Asia mill", region: "Gold wrap", cat: "Premium Paper", tag: "Shelf brand", img: "assets/aca67e11-11a7-4cae-aab0-b60b0bff1ce0.png", rating: 4.7, blurb: "Gold-wrap multipurpose sheet for distributors who sell on presentation.", features: ["Premium wrap", "80gsm core SKU", "Professional grade"] },
+  { id: "thermal-rolls", name: "Thermal Paper Rolls 80×80mm", origin: "POS / ATM", region: "Thermal paper", cat: "Thermal Rolls", tag: "POS & ATM", img: "assets/thermal-rolls.jpg", rating: 4.7, blurb: "80 × 80 mm thermal paper rolls for POS terminals, cash registers and ATMs. 50 rolls per carton, moisture-proof packing. USD 0.50 per roll FOB Thailand.", features: ["80 × 80 mm POS / ATM size", "50 rolls per carton", "USD 0.50 / roll FOB Thailand"] }
+];
+
+function productById(id) {
+  return PRODUCTS.find((p) => p.id === id);
+}
+
+function money(n) {
+  return "USD " + Number(n).toFixed(2);
+}
+
+function fobFor(gsm) {
+  return FOB[Number(gsm)] || null;
+}
+
+function lineTotal(gsm, reams) {
+  const unit = fobFor(gsm);
+  if (!unit) return null;
+  return { unit, reams, total: unit * reams, carton: unit * 5 };
+}
+
+function waLink(text) {
+  return "https://wa.me/" + WA + (text ? "?text=" + encodeURIComponent(text) : "");
+}
+
+function mailLink(subject, body) {
+  return "mailto:" + MAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+}
+
+function setActiveNav() {
+  const file = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+  document.querySelectorAll("[data-nav]").forEach((a) => {
+    const target = a.getAttribute("data-nav");
+    if (file === target || (file === "" && target === "index.html")) a.classList.add("active");
+  });
+}
+
+function toggleMenu() {
+  document.getElementById("mobileNav")?.classList.toggle("open");
+}
+
+function renderCards(el, limit) {
+  if (!el) return;
+  const list = limit ? PRODUCTS.slice(0, limit) : PRODUCTS;
+  el.innerHTML = list.map((p) => `
+    <article class="card">
+      <div class="pic"><img src="${p.img}" alt="${p.name} A4 copy paper"></div>
+      <div class="body">
+        <div class="tag">${p.origin} · ${p.tag}</div>
+        <h3>${p.name}</h3>
+        <p>${p.blurb}</p>
+        <div class="stars">★ ${p.rating} · ${p.cat}</div>
+        <div class="feats">${p.features[0]} · ${p.features[1]}</div>
+        <a class="btn" href="product.html?id=${p.id}">Configure & quote</a>
+      </div>
+    </article>`).join("");
+}
+
+function saveQuote(data) {
+  const all = JSON.parse(localStorage.getItem("careyQuotes") || "[]");
+  all.unshift({ ...data, at: new Date().toISOString() });
+  localStorage.setItem("careyQuotes", JSON.stringify(all.slice(0, 20)));
+  localStorage.setItem("careyLastQuote", JSON.stringify(data));
+}
+
+function quoteMessage(data) {
+  return [
+    "Carey Paper quote request",
+    "Company: " + (data.company || "-"),
+    "Contact: " + (data.name || "-"),
+    "Country: " + (data.country || "-"),
+    "Email: " + (data.email || "-"),
+    "Phone: " + (data.phone || "-"),
+    "Brand: " + (data.brand || "-"),
+    "GSM: " + (data.gsm || "-"),
+    "Buyer: " + (data.buyer || "-"),
+    "Qty: " + (data.qty || "-") + " " + (data.unit || "reams"),
+    data.gsm === "thermal" ? "FOB Thailand: USD 0.50 / roll (USD 25.00 / carton of 50 rolls)" : (data.gsm && FOB[data.gsm] ? "FOB/ream: USD " + FOB[data.gsm].toFixed(2) : "FOB: on request"),
+    data.est ? "Est. FOB: " + data.est : "",
+    "Note: " + (data.note || "-")
+  ].filter(Boolean).join("\n");
+}
+
+document.addEventListener("DOMContentLoaded", setActiveNav);
+
+</script>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const p = productById(params.get("id") || "double-a") || PRODUCTS[0];
+    const thermal = p.id === "thermal-rolls";
+    document.title = thermal ? "Thermal Paper Rolls 80x80mm – Carey Paper Co." : p.name + " A4 Copy Paper – Carey Paper Co.";
+    const META_DESC = {
+      "double-a": "Double A A4 copy paper FOB Thailand: 70gsm USD 1.30, 75gsm USD 1.40, 80gsm USD 1.50 per ream. Original mill wrap, 20ft loads for African importers.",
+      "ik-plus": "IK Plus A4 copy paper FOB Thailand: 70gsm USD 1.30, 75gsm USD 1.40, 80gsm USD 1.50 per ream. Original mill wrap, moisture-proof packing, 20ft loads.",
+      "rotatrim": "Mondi Rotatrim A4 copy paper FOB Thailand: 70gsm USD 1.30, 75gsm USD 1.40, 80gsm USD 1.50 per ream. FSC mix, original wrap, 20ft loads to Africa.",
+      "paperone": "PaperOne A4 copy paper FOB Thailand: 70gsm USD 1.30, 75gsm USD 1.40, 80gsm USD 1.50 per ream. Original mill wrap, 5 reams per carton, 20ft loads.",
+      "navigator": "Navigator A4 copy paper FOB Thailand: 70gsm USD 1.30, 75gsm USD 1.40, 80gsm USD 1.50 per ream. High-brightness premium paper, original wrap, 20ft loads.",
+      "xerox": "Xerox A4 copy paper FOB Thailand: 70gsm USD 1.30, 75gsm USD 1.40, 80gsm USD 1.50 per ream. Copier-ready, original mill wrap, 20ft container loads.",
+      "jk-paper": "JK Paper A4 copy paper FOB Thailand: 70gsm USD 1.30, 75gsm USD 1.40, 80gsm USD 1.50 per ream. Original mill wrap, moisture-proof packing, 20ft loads.",
+      "chamex": "Chamex A4 copy paper FOB Thailand: 70gsm USD 1.30, 75gsm USD 1.40, 80gsm USD 1.50 per ream. Original mill wrap, 5 reams per carton, 20ft loads.",
+      "paperline-gold": "Paperline Gold A4 copy paper FOB Thailand: 70gsm USD 1.30, 75gsm USD 1.40, 80gsm USD 1.50 per ream. Premium wrap, original packing, 20ft loads.",
+      "thermal-rolls": "80x80mm thermal paper rolls for POS and ATMs: USD 0.50 per roll FOB Thailand (USD 25.00 per carton of 50 rolls). Request a 24h CIF quote for your port."
+    };
+    let md = document.querySelector('meta[name="description"]');
+    if (!md) { md = document.createElement("meta"); md.setAttribute("name", "description"); document.head.appendChild(md); }
+    md.setAttribute("content", META_DESC[p.id] || (p.name + " A4 copy paper FOB Thailand. 70gsm USD 1.30, 75gsm USD 1.40, 80gsm USD 1.50 per ream."));
+    let canon = document.querySelector('link[rel="canonical"]');
+    if (!canon) { canon = document.createElement("link"); canon.setAttribute("rel", "canonical"); document.head.appendChild(canon); }
+    canon.setAttribute("href", "https://globalcareypaper.com/product.html?id=" + p.id);
+    document.getElementById("productRoot").innerHTML = `
+      <div>
+        <div class="card">
+          <div class="pic" style="height:320px"><img src="${p.img}" alt="${p.name}"></div>
+        </div>
+        <ul class="lead" style="margin-top:16px;padding-left:18px">
+          ${p.features.map(f => "<li>"+f+"</li>").join("")}
+        </ul>
+      </div>
+      <div>
+        <div class="tag">${p.origin} · ${p.region}</div>
+        <h1 style="font-size:2rem;margin:6px 0">${p.name}${thermal ? "" : " – A4 copy paper"}</h1>
+        <p class="lead">${p.blurb}</p>
+        <div class="certs" style="grid-template-columns:1fr 1fr;margin:16px 0">
+          ${thermal ? `<div class="cert"><b>Size</b>80 × 80 mm</div>
+          <div class="cert"><b>Use</b>POS, cash register, ATM</div>
+          <div class="cert"><b>Carton</b>50 rolls</div>
+          <div class="cert"><b>Price</b>USD 0.50 / roll FOB Thailand</div>` : `<div class="cert"><b>Size</b>A4 210 × 297 mm</div>
+          <div class="cert"><b>GSM</b>60–100 (tariff on 70/75/80)</div>
+          <div class="cert"><b>Ream</b>500 sheets</div>
+          <div class="cert"><b>Carton</b>5 reams</div>`}
+        </div>
+        <form id="cfg" class="grid">
+          <div>
+            <label>GSM weight</label>
+            <select name="gsm" required>
+              <option value="70">70gsm — USD 1.30 FOB</option>
+              <option value="75">75gsm — USD 1.40 FOB</option>
+              <option value="80" selected>80gsm — USD 1.50 FOB</option>
+              <option value="60">60gsm — on request</option>
+              <option value="90">90gsm — on request</option>
+              <option value="100">100gsm — on request</option>
+            </select>
+          </div>
+          <div>
+            <label>Buyer type</label>
+            <select name="buyer" required>
+              <option value="Importer">Importer</option>
+              <option value="Distributor">Distributor</option>
+              <option value="Copy shop">Copy shop</option>
+              <option value="Office / SME">Office / SME</option>
+              <option value="Tender">Government / tender</option>
+            </select>
+          </div>
+          <div>
+            <label>Quantity</label>
+            <input type="number" name="qty" min="1" value="5" required />
+          </div>
+          <div>
+            <label>Unit</label>
+            <select name="unit">
+              <option value="reams">Reams</option>
+              <option value="cartons" selected>Cartons (5 reams)</option>
+              <option value="20ft">20ft containers</option>
+            </select>
+          </div>
+        </form>
+        <div class="pricebox" id="box" style="margin-top:14px"></div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
+          <button class="btn" id="sendQuote" type="button">Send this configuration</button>
+          <a class="btn dark" id="waCfg" target="_blank" rel="noopener">WhatsApp this spec</a>
+        </div>
+      </div>`;
+
+    const form = document.getElementById("cfg");
+    if (thermal) {
+      form.gsm.innerHTML = '<option value="thermal">80 × 80 mm — USD 0.50 / roll FOB</option>';
+      form.unit.innerHTML = '<option value="rolls">Rolls</option><option value="cartons" selected>Cartons (50 rolls)</option><option value="20ft">20ft containers</option>';
+      form.qty.value = 1;
+    }
+    function reamsOf() {
+      const qty = Number(form.qty.value || 0);
+      const unit = form.unit.value;
+      if (unit === "cartons") return qty * 5;
+      if (unit === "20ft") return qty * 7800;
+      return qty;
+    }
+    function refresh() {
+      const gsm = form.gsm.value;
+      const reams = reamsOf();
+      const calc = lineTotal(gsm, reams);
+      const box = document.getElementById("box");
+      if (thermal) {
+        const qty = Number(form.qty.value || 0);
+        const rolls = form.unit.value === "cartons" ? qty * 50 : qty;
+        box.innerHTML = form.unit.value === "20ft"
+          ? "<span>FOB Thailand · Thermal rolls 80 × 80 mm · USD 0.50 / roll</span><b>Quoted per container</b><span>USD 25.00 / carton of 50 rolls · FOB — request 24h quote for CIF</span>"
+          : `<span>FOB Thailand · Thermal rolls 80 × 80 mm · ${rolls.toLocaleString()} rolls</span><b>${money(rolls * 0.5)}</b><span>USD 0.50 / roll · USD 25.00 / carton of 50 rolls · FOB — request 24h quote for CIF</span>`;
+      } else if (!calc) {
+        box.innerHTML = "<span>Published tariff covers 70 / 75 / 80gsm. This weight is quoted to the lot.</span><b>On request</b>";
+      } else {
+        box.innerHTML = `<span>FOB Thailand · ${p.name} · ${gsm}gsm · ${reams.toLocaleString()} reams</span>
+          <b>${money(calc.total)}</b>
+          <span>${money(calc.unit)} / ream · ${money(calc.carton)} / carton · freight extra</span>`;
+      }
+      const payload = thermal ? {
+        brand: p.name, gsm: "thermal", buyer: form.buyer.value, qty: form.qty.value, unit: form.unit.value,
+        est: form.unit.value === "20ft" ? "on request" : money((form.unit.value === "cartons" ? Number(form.qty.value || 0) * 50 : Number(form.qty.value || 0)) * 0.5)
+      } : {
+        brand: p.name, gsm, buyer: form.buyer.value, qty: form.qty.value, unit: form.unit.value,
+        est: calc ? money(calc.total) : "on request"
+      };
+      const msg = quoteMessage(payload);
+      document.getElementById("waCfg").href = waLink(msg);
+      return payload;
+    }
+    form.addEventListener("input", refresh);
+    refresh();
+    document.getElementById("sendQuote").onclick = () => {
+      const payload = refresh();
+      saveQuote(payload);
+      location.href = "quote.html?brand=" + encodeURIComponent(p.id) + "&gsm=" + form.gsm.value + "&qty=" + form.qty.value + "&unit=" + form.unit.value + "&buyer=" + encodeURIComponent(form.buyer.value);
+    };
+  </script>
+
+<script>
+function toggleMenu(){
+  var n=document.getElementById("mobileNav");
+  if(!n) return;
+  n.classList.toggle("open");
+  n.style.display = n.classList.contains("open") ? "grid" : "none";
+}
+function renderCards(){ /* cards are static now */ }
+</script>
+
+
+
+</body>
+</html>
